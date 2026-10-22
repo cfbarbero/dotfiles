@@ -9,6 +9,14 @@ fi
 # Update Homebrew recipes
 brew update
 
+# Homebrew ignores formulae from third-party taps until they are trusted
+brew trust --formula \
+  aws/tap/copilot-cli \
+  datadog-labs/pack/pup \
+  denisidoro/tools/navi \
+  infisical/get-cli/infisical \
+  mike-engel/jwt-cli/jwt-cli \
+  kandji-inc/iructl/iructl
+
 # Install all our dependencies with bundle (See Brewfile)
-brew tap homebrew/bundle
 brew bundle --file="$DIR/Brewfile" --verbose

@@ -32,7 +32,6 @@ eval "$(starship init bash)"
 export PATH=$PATH:$HOME/.tgenv/bin
 
 #Pipx
-eval "$(register-python-argcomplete pipx)"
 
 ## iTerm shell integration
 test -e "${HOME}/.iterm2_shell_integration.bash" && source "${HOME}/.iterm2_shell_integration.bash"

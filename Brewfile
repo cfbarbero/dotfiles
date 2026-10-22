@@ -1,6 +1,4 @@
-tap "jmespath/jmespath"
 tap "aws/tap"
-tap "adoptopenjdk/openjdk"
 
 brew "mas"
 # brew "awscli"
@@ -9,22 +7,22 @@ brew "bash-completion"
 brew "git"
 brew "aws/tap/copilot-cli"
 
-brew "cmake"
+# brew "cmake"
 # brew "libgit2"
 # brew "binutils"
-brew "aws-sam-cli"
+# brew "aws-sam-cli"
 brew "tree"
 # cask "connectiq"
 brew "jenv"
 # brew "xz"
-brew "zlib"
-brew "dnsmasq"
-brew "coreutils"
+# brew "zlib"
+# brew "dnsmasq"
+# brew "coreutils"
 brew "starship"
 brew "onefetch"
-brew "bfg"
-cask "aws-vault"
-cask "sqlworkbenchj"
+# brew "bfg"
+# cask "aws-vault"
+# cask "sqlworkbenchj"
 
 # python
 brew "pyenv"
@@ -36,29 +34,28 @@ brew "pipx"
 
 # Apps
 brew "docker"
-cask "gitup"
+# cask "gitup"
 cask "iterm2"
-cask "lastpass"
+# cask "lastpass"
 cask "visual-studio-code"
-cask "sourcetree"
-brew "fish"
+# cask "sourcetree"
+# brew "fish"
 brew "asciinema"
-cask "pgadmin4"
+# cask "pgadmin4"
 
 
 # Utilities
-brew "telnet"
+# brew "telnet"
 brew "moreutils"
-brew "openssl"
-brew "gpg"
+# brew "openssl"
+# brew "gpg"
 brew "jq"
 brew "jp"
-brew "ssh-copy-id"
+# brew "ssh-copy-id"
 brew "httpie"
-cask "logitech-options"
 brew "wget"
-brew "lastpass-cli"
-brew "pwgen"
+# brew "lastpass-cli"
+# brew "pwgen"
 brew "readline"
 brew "denisidoro/tools/navi"
 brew "shellcheck"
@@ -70,72 +67,68 @@ brew "gitleaks"
 brew "tfenv"
 brew "tflint"
 cask "http-toolkit"
-brew "git-flow"
 
 cask "mitmproxy" # http proxy
 
 # node stuff
-brew "node"
+brew "node@22"
 brew "nvm"
 brew "yarn"
 
 # Other stuff
-cask "google-cloud-sdk" 
-cask "slack"
+# cask "google-cloud-sdk" 
+# cask "slack"
 cask "postman"
 
 # Fonts
-cask "font-fira-code"
-
-# Required for CloudMapper
-brew "autoconf"
-brew "automake"
-brew "libtool"
+# cask "font-fira-code"
 
 brew "figlet"
-brew "ruby"
-brew "redis"
+# brew "ruby"
+# brew "redis"
 
 
-brew "terraformer"
-brew "circleci"
 brew "gh"
 cask "rectangle"
 brew "yq"
-cask "redisinsight"
-brew "rain"
 brew "direnv"
 brew "terraform-docs"
-brew "docker-credential-helper-ecr"
-brew "checkov"
-brew "gitui"
 
-cask "snowflake-snowsql"
-
-tap "turbot/tap"
 brew "steampipe"
 
-cask "cyberduck"
-
-# CloudMapper Stuff
-brew "autoconf"
-brew "automake"
-brew "freetype"
-brew "jq"
-brew "libtool"
-
-
-brew "semgrep"
-brew "hadolint"
-brew "trivy"
-
-brew "snyk-cli"
-cask "zap"
 brew "git-xargs"
 
 brew "uv"
 
-tap "sst/tap"
 brew "opencode"
 
 brew "pnpm"
+
+brew "git-lfs"
+
+brew "datadog-labs/pack/pup"
+cask "warp"
+
+brew "libpq"
+brew "infisical/get-cli/infisical"
+cask "1password"
+tap "supabase/tap"
+brew "supabase"
+brew "mike-engel/jwt-cli/jwt-cli"
+brew "kandji-inc/iructl/iructl"
+brew "azure-cli"
+brew "cloudflared"
+brew "crane"
+brew "dbmate"
+brew "git-filter-repo"
+brew "helm"
+brew "imagemagick"
+brew "pandoc"
+brew "poppler"
+brew "render"
+brew "snowflake-cli"
+brew "temporalio/brew/temporal-cloud"
+cask "1password-cli"
+cask "drawio"
+cask "libreoffice"
+cask "pd"

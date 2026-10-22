@@ -1,9 +1,6 @@
 [user]
 email = cfbarbero@gmail.com
 name = Cris Barbero
-[credential]
-helper = "!aws codecommit credential-helper $@"
-UseHttpPath = true
 [color]
 ui = auto
 [alias]
@@ -46,4 +43,4 @@ squash-branch = git rebase -i master
 
 clean-branches = "!git po && git dgb"
 
-clb = "!git checkout trunk && git pull && git po && git dgb"
+clb = "!git checkout main && git pull && git po && git dgb"

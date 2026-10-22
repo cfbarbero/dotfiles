@@ -65,7 +65,6 @@ export PYENV_VIRTUALENV_DISABLE_PROMPT=1
 export PATH=$PATH:/opt/homebrew/opt/postgresql@16/bin:
 
 #Pipx
-eval "$(register-python-argcomplete pipx)"
 export PATH=$PATH:$HOME/.local/bin
 
 # Poetry
@@ -177,7 +176,7 @@ aws-sso-stridehealth(){
 
 ### Functions
 
-alias stride='cd ~/projects/stride'
+alias greenlite='cd ~/projects/greenlite'
 
 alias redshift='PGPASSWORD=$(lpass show --password "[stride-redshift-bi]stride_master") psql -h stride-redshift-bi.chtiuoaujeat.us-west-2.redshift.amazonaws.com -d dev -U stride_master -p 5439'
 alias sqlworkbenchj='java -jar /Applications/SQLWorkbenchJ.app/Contents/Java/sqlworkbench.jar </dev/null &>/dev/null &'
