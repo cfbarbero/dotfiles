@@ -44,3 +44,9 @@ squash-branch = git rebase -i master
 clean-branches = "!git po && git dgb"
 
 clb = "!git checkout main && git pull && git po && git dgb"
+
+# Work repos use the Bretton identity
+[includeIf "gitdir:~/Projects/greenlite/"]
+	path = ~/.gitconfig-bretton
+[includeIf "gitdir:~/Projects/personal-ai/"]
+	path = ~/.gitconfig-bretton
